@@ -2,6 +2,10 @@
 
 Interactive client-side simulator comparing **8-Way Block Set Associative (BSA) + LRU** vs. **8-Way BSA + MRU** cache replacement policies over a 1024-block main memory ( timing equations: `Non-Load-Through` vs. `Load-Through`).
 
+## Live Deployment
+
+- **Vercel:** [https://csarch2-g9-cache-machine.vercel.app](https://csarch2-g9-cache-machine.vercel.app)
+
 ## Prerequisites
 
 - **Node.js** 18+ (20 LTS recommended)
