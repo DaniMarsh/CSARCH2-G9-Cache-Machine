@@ -1,9 +1,9 @@
 # CSARCH2 Cache Memory Simulator (Machine 9)
 
-Authors (S05):
-Crisologo, Paul Martin Ryan
-Del Rosario, Ralph Andrei
-Gregorio, John Marc
+Authors (S05):\
+Crisologo, Paul Martin Ryan\
+Del Rosario, Ralph Andrei\
+Gregorio, John Marc\
 Marquez, James Benedict
 
 Interactive client-side simulator comparing **8-Way Block Set Associative (BSA) + LRU** vs. **8-Way BSA + MRU** cache replacement policies over a 1024-block main memory (timing equations: `Non-Load-Through` vs. `Load-Through`).
