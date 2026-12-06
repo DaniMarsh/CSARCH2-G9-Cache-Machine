@@ -2,7 +2,7 @@
 
 Interactive client-side simulator comparing **8-Way Block Set Associative (BSA) + LRU** vs. **8-Way BSA + MRU** cache replacement policies over a 1024-block main memory (timing equations: `Non-Load-Through` vs. `Load-Through`).
 
-> **Video Walkthrough:** _[Add YouTube walkthrough link here]_
+> **Video Walkthrough:** [https://www.youtube.com/watch?v=CfiriFC2TwA]
 
 ---
 
